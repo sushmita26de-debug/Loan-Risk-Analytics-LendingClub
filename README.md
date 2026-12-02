@@ -6,7 +6,7 @@ Analysed 791,538 LendingClub loans (2013-2015) to find what drives default, whet
 
 | File | What it is |
 |---|---|
-| `README.pdf` | Full project write-up - start here |
-| `Dashboard_Snapshots.pdf` | Screenshots of the 3 dashboard pages |
-| `LendingClub_Dashboard_Loan_Risk_Analytics.pbit` | Power BI template (report and data model, no data) |
-| `sql/` | 9 SQL scripts, numbered 00-08 in run order |
+| [README.pdf](README.pdf) | Full project write-up - start here |
+| [Dashboard_Snapshots.pdf](Dashboard_Snapshots.pdf) | Screenshots of the 3 dashboard pages |
+| [LendingClub_Dashboard_Loan_Risk_Analytics.pbit](LendingClub_Dashboard_Loan_Risk_Analytics.pbit) | Power BI template (report and data model, no data) |
+| [sql/](sql) | 9 SQL scripts, numbered 00-08 in run order |

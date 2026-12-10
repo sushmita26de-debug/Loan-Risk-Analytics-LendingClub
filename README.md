@@ -1,6 +1,6 @@
 # LendingClub Loan Risk Analytics
 
-SQL + Power BI portfolio project - Sushmita De
+SQL + Power BI portfolio project
 
 ## 1. Project at a glance
 
@@ -25,8 +25,12 @@ I built a SQL pipeline and a 3-page Power BI report that answers these from each
     <td>A PostgreSQL pipeline (staging, cleaning, a star schema with 6 dimensions, analysis views), an expected-loss breakdown, an 8-factor risk scorecard with an out-of-time backtest, and a 3-page Power BI report with a cutoff simulator</td>
   </tr>
   <tr>
-    <td><b>Skills used</b></td>
-    <td>SQL (PostgreSQL), data quality checks, data modelling, credit risk metrics (PD, EAD, LGD), DAX, Power BI, data storytelling</td>
+    <td><b>Tools</b></td>
+    <td>SQL (PostgreSQL), Power BI, DAX</td>
+  </tr>
+  <tr>
+    <td><b>Skills</b></td>
+    <td>Data quality checks, data modelling, credit risk metrics (PD, EAD, LGD), data storytelling</td>
   </tr>
 </table>
 
@@ -129,12 +133,3 @@ Six findings, each with the action it supports. All figures cover loans issued 2
 | **The scorecard ranks risk 5x, but pricing moves only 1.8x.** Default falls from 37.6% to 7.6% across the score bands, while rates only fall from 17.1% to 9.5%. | Use the score alongside grade: reprice band 1 and offer better rates to band 5 |
 | **It holds up on unseen loans.** Built on 2013-14 loans, it still ranked 2015 loans (lift 3.4x vs 3.6x, PSI 0.006), and 2015 borrowers in the same band defaulted more while paying less. | Monitor band default rates and PSI every quarter, and recalibrate the points when bands drift |
 | **Acting on it is a trade-off.** Declining the riskiest 2.6% of loans avoids \$114M of losses and adds \$13M of return. Declining the riskiest 20% cuts the default rate from 18.8% to 14.4% and avoids \$631M of losses, but gives up \$105M of return. | Decline the lowest-scoring 2-3% now, and set any deeper cutoff against funding costs |
-
-## Files in this repo
-
-| File | What it is |
-|---|---|
-| [README.pdf](README.pdf) | This write-up as a PDF |
-| [Dashboard_Snapshots.pdf](Dashboard_Snapshots.pdf) | Screenshots of the 3 dashboard pages |
-| [LendingClub_Dashboard_Loan_Risk_Analytics.pbit](LendingClub_Dashboard_Loan_Risk_Analytics.pbit) | Power BI template (report and data model, no data) |
-| [sql/](sql) | 9 SQL scripts, numbered 00-08 in run order |

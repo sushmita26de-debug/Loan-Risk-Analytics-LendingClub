@@ -1,6 +1,4 @@
-# LendingClub Loan Risk Analytics
-
-SQL + Power BI portfolio project
+# LendingClub Loan Risk Analytics (SQL + Power BI)
 
 ## 1. Project at a glance
 
